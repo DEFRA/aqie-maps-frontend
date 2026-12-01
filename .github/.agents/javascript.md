@@ -140,7 +140,7 @@ We recommend using [Node Version Manager (nvm)](https://github.com/nvm-sh/nvm) t
 All projects should include a `.nvmrc` file at the root of the project with the Node.js version specified. This helps to ensure that all developers are using the same version of Node.js and can help to avoid compatibility issues.
 
 ```
-v24.14.1
+v24.22.3
 ```
 
 ### 1.5 Dependency Management
