@@ -9,6 +9,13 @@
         "notes": "braces stack-exhaustion DoS, no patched version exists upstream (braces latest is 3.0.3, still affected). Cascades through micromatch->fast-glob->globby->stylelint->stylelint-config-* (dev/build tooling, not in prod) and chokidar->nodemon (dev-only) / nunjucks (prod dependency, but chokidar is only invoked via nunjucks.watch, which defaults to false outside development - see src/config/config.js). Re-review before expiry in case an upstream fix lands.",
         "expiry": "9 November 2026"
       }
+    },
+    {
+      "GHSA-ghv9-86vm-4v8m": {
+        "active": true,
+        "notes": "cross-spawn Windows batch-file command injection, dev-only (cross-env, eslint, npm-run-all2 -> cross-spawn@7.0.6, never shipped to production which installs with --omit=dev). Patched version 7.1.0 was published 28 November 2026 but is blocked by our .npmrc min-release-age=7 policy until 5 December 2026. Re-run `npm audit fix` once the release age clears and remove this entry.",
+        "expiry": "6 December 2026"
+      }
     }
   ]
 }
